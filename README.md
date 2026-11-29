@@ -5,7 +5,7 @@
 
 <!-- TITOLO CENTRATO + SOTTOTITOLO + RIGA TERMINALE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=F8F9FA&center=true&vCenter=true&width=600&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=FF2A85&center=true&vCenter=true&width=600&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
   <br/>
   <sub><code>✦ ── Computer Engineering · Embedded Systems &amp; Software ── ✦</code></sub>
   <br/><br/>
@@ -34,7 +34,7 @@ Alongside engineering, I have a strong calling for the medical field and healthc
 
 <!-- TELEMETRIA & CODING STATS (TEMA ROSA LED/CIANO) -->
 <div align="center">
-  <sub>˚₊· ꒰ა <b>𝗌𝗒𝗌𝗍𝖾𝗆  𝗍𝖾𝗅𝖾𝗆𝖾𝗍𝗋𝗒</b> ໒꒱ ·₊˚</sub>
+  <sub>𝗌𝗒𝗌𝗍𝖾𝗆  𝗍𝖾𝗅𝖾𝗆𝖾𝗍𝗋𝗒</sub>
   <br/><br/>
   <!-- Grafico di attività -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mlaklaa&bg_color=0D1117&color=FF6B9D&line=00E5FF&point=FFB3C6&area=true&area_color=FF6B9D&hide_border=false&border_color=1E2235" width="85%"/>

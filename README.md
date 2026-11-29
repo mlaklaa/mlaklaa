@@ -5,7 +5,7 @@
 
 <!-- NOME E SOTTOTITOLO (SENZA LINEA DI SEPARAZIONE GRIGIA) -->
 <div align="center">
-  <p><b><font size="6"> 𝓜𝓪𝓻𝔀𝓪 𝓛𝓪𝓴𝓵𝓪𝓪 </font></b></p>
+ <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=F8F9FA&center=true&vCenter=true&width=500&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
   <sub><code>✦ ── 𝖢𝗈𝗆𝗉𝗎𝗍𝖾𝗋 𝖤𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀 · 𝖤𝗆𝖻𝖾𝖽𝖽𝖾𝖽 𝖲𝗒𝗌𝗍𝖾𝗆𝗌 &amp; 𝖲𝗈𝖿𝗍𝗐𝖺𝗋𝖾 ── ✦</code></sub>
 </div>
 <br/>

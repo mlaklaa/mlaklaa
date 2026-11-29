@@ -1,6 +1,6 @@
-<!-- TOP WAVE (SOTTILE, STILE AMBIENT LIGHT SCURO) -->
+<!-- TOP WAVE (SFUMATURA NERO -> ROSA LED -> CIANO ELETTRICO) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:3B0D22,75:8A1538,100:0D1117&height=90&section=header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:FF6B9D,65:00E5FF,100:0D1117&height=95&section=header" width="100%"/>
 </div>
 
 <!-- NOME E SOTTOTITOLO MINIMALE -->
@@ -11,37 +11,27 @@
 
 <br/>
 
-<!-- BOX CENTRALE: PERSONAGGIO PIXEL CUTE + ASCII ART + RIGA TERMINALE -->
+<!-- FARFALLA NEON CENTRALE (SI FONDE CON LO SFONDO NERO) + RIGA TERMINALE -->
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="110">
-        <!-- Puoi sostituire questo link con una tua pixel-art/gif salvata nella repo -->
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cat%20with%20Wry%20Smile.png" width="75" alt="cute icon"/>
-      </td>
-      <td align="left">
-        <pre>
-█░█ █▀▀ █░░ █░░ █▀█   █░█░█ █▀█ █▀█ █░░ █▀▄
-█▀█ ██▄ █▄▄ █▄▄ █▄█   ▀▄▀▄▀ █▄█ █▀▄ █▄▄ █▄▀
-        </pre>
-      </td>
-    </tr>
-  </table>
-  <sub><span style="color:#FF4D8D"><code>&gt; system online — welcome_</code></span></sub>
+  <img src="https://github.com/mlaklaa/mlaklaa/blob/main/butterfly.png?raw=true" width="190" alt="neon butterfly"/>
+  <br/>
+  <sub><span style="color:#FF6B9D"><code>&gt; system online — welcome_</code></span></sub>
 </div>
 
 <br/>
 
-<!-- SEZIONE WHOAMI (NON CRINGE, DOPPIA ANIMA: AUTOMOTIVE/MACCHINE + MEDICINA/CRI) -->
+<!-- SEZIONE WHOAMI -->
 ### `whoami`
 
-I'm **Marwa**, a third-year Computer Engineering student at the University of Bergamo. I've always been fascinated by how complex machines actually work under the hood—from low-level microcontrollers and electronics to automotive architectures. 
+I'm **Marwa**, a Computer Engineering student at the University of Bergamo with a deep fascination for complex machinery and understanding exactly how things work under the hood. I love exploring low-level systems, microcontrollers, and automotive hardware—basically, figuring out the intersection of electronics, software, and mechanical power.
 
-At the same time, volunteering with the **Red Cross** sparked a deep interest in the medical field and biomedical technology. Right now, I'm exploring the intersection of both worlds: building embedded hardware, real-time systems, and software tools—whether that means low-level firmware, vehicle electronics, or medical device simulations.
+Alongside engineering, I have a strong calling for the medical field and healthcare. Serving as a volunteer with the **Red Cross (Croce Rossa)** has been an eye-opening experience that continuously inspires me. I hope to bridge these two paths, applying my technical skills to medical device technology, biomedical systems, or back-end developments that can make a tangible difference in emergency response and care.
+
+When I’m not debugging circuits or studying system architectures, you’ll likely find me analyzing automotive design, working on hardware simulations, or on duty.
 
 <br/>
 
-<!-- ICONE TECH PICCOLE E ORDINATE SU DUE RIGHE -->
+<!-- ICONE TECH PICCOLE E ORDINATE -->
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,linux,git,vscode,postgres,sqlite,arduino&perline=10" height="32"/>
 </div>
@@ -50,14 +40,14 @@ At the same time, volunteering with the **Red Cross** sparked a deep interest in
 <hr/>
 <br/>
 
-<!-- GRAFICO ATTIVITÀ + STATISTICHE IMPILATE AL CENTRO COME NELLO SCREENSHOT -->
+<!-- GRAFICO ATTIVITÀ + STATISTICHE IN PALETTE ROSA LED & CIANO -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mlaklaa&bg_color=0D1117&color=FF4D8D&line=E10600&point=FFFFFF&area=false&hide_border=false&border_color=261522" width="85%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mlaklaa&bg_color=0D1117&color=FF6B9D&line=00E5FF&point=FFB3C6&area=true&area_color=FF6B9D&hide_border=false&border_color=1E2235" width="85%"/>
   <br/>
-  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=mlaklaa&show_icons=true&bg_color=0D1117&title_color=FF4D8D&icon_color=E10600&text_color=C9D1D9&border_color=261522" />
-  <img height="155em" src="https://github-readme-streak-stats.herokuapp.com/?user=mlaklaa&background=0D1117&border=261522&stroke=261522&ring=FF4D8D&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF4D8D&sideLabels=C9D1D9&dates=8B949E" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=mlaklaa&show_icons=true&bg_color=0D1117&title_color=FF6B9D&icon_color=00E5FF&text_color=E6EDF3&border_color=1E2235" />
+  <img height="155em" src="https://github-readme-streak-stats.herokuapp.com/?user=mlaklaa&background=0D1117&border=1E2235&stroke=1E2235&ring=FF6B9D&fire=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6B9D&sideLabels=E6EDF3&dates=8B949E" />
   <br/>
-  <img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlaklaa&layout=compact&bg_color=0D1117&title_color=FF4D8D&text_color=C9D1D9&border_color=261522" />
+  <img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlaklaa&layout=compact&bg_color=0D1117&title_color=00E5FF&text_color=E6EDF3&border_color=1E2235" />
 </div>
 
 <br/>
@@ -67,5 +57,5 @@ At the same time, volunteering with the **Red Cross** sparked a deep interest in
 <div align="center">
   <sub>Bergamo, Italy • <code>marwalaklaa2112@gmail.com</code></sub>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:8A1538,75:3B0D22,100:0D1117&height=70&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:00E5FF,65:FF6B9D,100:0D1117&height=75&section=footer" width="100%"/>
 </div>

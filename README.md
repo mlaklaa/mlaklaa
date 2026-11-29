@@ -1,11 +1,11 @@
-<<!-- TOP WAVE (ROSA LED SU NERO) -->
+<!-- TOP WAVE (ROSA LED SU NERO) -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:FF1493,50:FF69B4,70:FFB6C1,100:0D1117&height=95&section=header" width="100%"/>
 </div>
 
 <!-- TITOLO CENTRATO + SOTTOTITOLO + RIGA TERMINALE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=FF2A85&center=true&vCenter=true&width=600&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=FF1493&center=true&vCenter=true&width=600&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
   <br/>
   <sub><code>✦ ── Computer Engineering · Embedded Systems &amp; Software ── ✦</code></sub>
   <br/><br/>
@@ -13,9 +13,7 @@
 </div>
 
 
-### Who i am
-
-I'm **𝖬𝖺𝗋𝗐𝖺** ♡, a Computer Engineering student at the University of Bergamo with a deep fascination for complex machinery, cars  and understanding exactly how things work under the hood. I love exploring low-level systems, microcontrollers, and automotive hardware—basically, figuring out the intersection of electronics, software, and mechanical power.
+Hi, i'm **𝖬𝖺𝗋𝗐𝖺** ♡, a Computer Engineering student at the University of Bergamo with a deep fascination for complex machinery, cars  and understanding exactly how things work under the hood. I love exploring low-level systems, microcontrollers, and automotive hardware—basically, figuring out the intersection of electronics, software, and mechanical power.
 
 Alongside engineering, I have a strong calling for the medical field and healthcare. Serving as a volunteer with the **Red Cross (Croce Rossa)** has been an eye-opening experience that continuously inspires me. I hope to bridge these two paths, applying my technical skills to medical device technology, biomedical systems, or back-end developments that can make a tangible difference in emergency response and care.
 
@@ -45,6 +43,24 @@ Alongside engineering, I have a strong calling for the medical field and healthc
   <br/>
   <!-- Linguaggi più usati -->
   <img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlaklaa&layout=compact&bg_color=0D1117&title_color=00E5FF&text_color=E6EDF3&border_color=1E2235" />
+</div>
+<!-- FEATURED REPOSITORIES -->
+<div align="center">
+  <sub>✦ ──── <b>featured projects</b> ──── ✦</sub>
+  <br/><br/>
+  <a href="https://github.com/mlaklaa/Scuba_cat">
+    <img height="125em" src="https://github-readme-stats.vercel.app/api/pin/?username=mlaklaa&repo=Scuba_cat&bg_color=0D1117&title_color=FF2A85&icon_color=FF69B4&text_color=E6EDF3&border_color=261522" />
+  </a>
+  <a href="https://github.com/mlaklaa/Thermal-Ice">
+    <img height="125em" src="https://github-readme-stats.vercel.app/api/pin/?username=mlaklaa&repo=Thermal-Ice&bg_color=0D1117&title_color=FF2A85&icon_color=FF69B4&text_color=E6EDF3&border_color=261522" />
+  </a>
+  <br/>
+  <a href="https://github.com/mlaklaa/iot-friendship-lamp">
+    <img height="125em" src="https://github-readme-stats.vercel.app/api/pin/?username=mlaklaa&repo=iot-friendship-lamp&bg_color=0D1117&title_color=FF2A85&icon_color=FF69B4&text_color=E6EDF3&border_color=261522" />
+  </a>
+  <a href="https://github.com/mlaklaa/MIPS--DAE-SIMULATION">
+    <img height="125em" src="https://github-readme-stats.vercel.app/api/pin/?username=mlaklaa&repo=MIPS--DAE-SIMULATION&bg_color=0D1117&title_color=FF2A85&icon_color=FF69B4&text_color=E6EDF3&border_color=261522" />
+  </a>
 </div>
 
 <br/>

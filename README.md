@@ -12,16 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2800&pause=1200&color=FF69B4&center=true&vCenter=true&width=580&height=30&lines=%3E+system+online+%E2%80%94+welcome_;%3E+exploring+low-level+systems+%26+automotive+electronics;%3E+bridging+embedded+engineering+%26+biomedical+tech" alt="Typing SVG" />
 </div>
 
-<!-- IL FIOCCO GIGANTE FUTURISTICO CHE FLUTTUA CON SCILE LED (image_6.png) -->
-<div align="center">
-  <img src="https://github.com/mlaklaa/mlaklaa/blob/main/cat.jpg?raw=true" width="380" alt="futuristic pink bow"/>
-  <br/><br/>
-  <sub><span style="color:#FF6B9D"><code>⊱ ──── { 𝗌𝗒𝗌𝗍𝖾𝗆 𝗈𝗇𝗅𝗂𝗇𝖾 — 𝗐𝖾𝗅𝖼𝗈𝗆𝖾_ } ──── ⊰</code></span></sub>
-</div>
 
-<br/>
-
-<!-- SEZIONE WHOAMI (ENG, CUTE & MATURO, SENZA CRINGE) -->
 ### Who i am
 
 I'm **𝖬𝖺𝗋𝗐𝖺** ♡, a Computer Engineering student at the University of Bergamo with a deep fascination for complex machinery, cars  and understanding exactly how things work under the hood. I love exploring low-level systems, microcontrollers, and automotive hardware—basically, figuring out the intersection of electronics, software, and mechanical power.

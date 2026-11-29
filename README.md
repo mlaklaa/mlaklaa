@@ -13,7 +13,7 @@
 
 <!-- FARFALLA NEON CENTRALE (SI FONDE CON LO SFONDO NERO) + RIGA TERMINALE -->
 <div align="center">
-  <img src="https://github.com/mlaklaa/mlaklaa/blob/main/butterfly.png?raw=true" width="190" alt="neon butterfly"/>
+  <img src="https://i.pinimg.com/736x/a9/9c/17/a99c17bce2c7391705c9e575a2f84dfd.jpg"  width="190" alt="neon butterfly"/>
   <br/>
   <sub><span style="color:#FF6B9D"><code>&gt; system online — welcome_</code></span></sub>
 </div>

@@ -1,14 +1,16 @@
-<!-- TOP WAVE (SOLO SFUMATURE DI ROSA LED SU NERO) -->
+<<!-- TOP WAVE (ROSA LED SU NERO) -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:FF1493,50:FF69B4,70:FFB6C1,100:0D1117&height=95&section=header" width="100%"/>
 </div>
 
-<!-- NOME E SOTTOTITOLO (SENZA LINEA DI SEPARAZIONE GRIGIA) -->
+<!-- TITOLO CENTRATO + SOTTOTITOLO + RIGA TERMINALE -->
 <div align="center">
- <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=F8F9FA&center=true&vCenter=true&width=500&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
-  <sub><code>✦ ── 𝖢𝗈𝗆𝗉𝗎𝗍𝖾𝗋 𝖤𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀 · 𝖤𝗆𝖻𝖾𝖽𝖽𝖾𝖽 𝖲𝗒𝗌𝗍𝖾𝗆𝗌 &amp; 𝖲𝗈𝖿𝗍𝗐𝖺𝗋𝖾 ── ✦</code></sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1&pause=100000&color=F8F9FA&center=true&vCenter=true&width=600&height=45&lines=MARWA+LAKLAA" alt="Marwa Laklaa" />
+  <br/>
+  <sub><code>✦ ── Computer Engineering · Embedded Systems &amp; Software ── ✦</code></sub>
+  <br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2800&pause=1200&color=FF69B4&center=true&vCenter=true&width=580&height=30&lines=%3E+system+online+%E2%80%94+welcome_;%3E+exploring+low-level+systems+%26+automotive+electronics;%3E+bridging+embedded+engineering+%26+biomedical+tech" alt="Typing SVG" />
 </div>
-<br/>
 
 <!-- IL FIOCCO GIGANTE FUTURISTICO CHE FLUTTUA CON SCILE LED (image_6.png) -->
 <div align="center">
